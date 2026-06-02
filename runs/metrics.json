@@ -1,0 +1,94 @@
+{
+  "best_val_accuracy": 0.8918918918918919,
+  "history": [
+    {
+      "epoch": 1.0,
+      "train_loss": 0.5662626114622206,
+      "train_accuracy": 0.6986390149060272,
+      "val_loss": 0.4875429965354301,
+      "val_accuracy": 0.7578378378378379
+    },
+    {
+      "epoch": 2.0,
+      "train_loss": 0.4340295835663109,
+      "train_accuracy": 0.7990926766040182,
+      "val_loss": 0.45729611052049174,
+      "val_accuracy": 0.7902702702702703
+    },
+    {
+      "epoch": 3.0,
+      "train_loss": 0.3451483435920774,
+      "train_accuracy": 0.853100021602938,
+      "val_loss": 0.32625265057022507,
+      "val_accuracy": 0.8508108108108108
+    },
+    {
+      "epoch": 4.0,
+      "train_loss": 0.2672163516534124,
+      "train_accuracy": 0.8870166342622596,
+      "val_loss": 0.4162853758399551,
+      "val_accuracy": 0.8237837837837838
+    },
+    {
+      "epoch": 5.0,
+      "train_loss": 0.2362682272282345,
+      "train_accuracy": 0.9010585439619788,
+      "val_loss": 0.3518394253704999,
+      "val_accuracy": 0.8508108108108108
+    },
+    {
+      "epoch": 6.0,
+      "train_loss": 0.1981510644753259,
+      "train_accuracy": 0.9211492763015771,
+      "val_loss": 0.392678659284437,
+      "val_accuracy": 0.8508108108108108
+    },
+    {
+      "epoch": 7.0,
+      "train_loss": 0.1542446204680659,
+      "train_accuracy": 0.942752214301145,
+      "val_loss": 0.32192603839410316,
+      "val_accuracy": 0.8735135135135135
+    },
+    {
+      "epoch": 8.0,
+      "train_loss": 0.11213755037102001,
+      "train_accuracy": 0.9533376539209333,
+      "val_loss": 0.3035296942897745,
+      "val_accuracy": 0.8854054054054054
+    },
+    {
+      "epoch": 9.0,
+      "train_loss": 0.09804309141812301,
+      "train_accuracy": 0.9637070641607258,
+      "val_loss": 0.3139919412458265,
+      "val_accuracy": 0.8918918918918919
+    },
+    {
+      "epoch": 10.0,
+      "train_loss": 0.09108362490297986,
+      "train_accuracy": 0.9691077986606178,
+      "val_loss": 0.5774050705658423,
+      "val_accuracy": 0.8767567567567568
+    },
+    {
+      "epoch": 11.0,
+      "train_loss": 0.09177483463984608,
+      "train_accuracy": 0.9628429466407431,
+      "val_loss": 0.3150399192040031,
+      "val_accuracy": 0.8908108108108108
+    },
+    {
+      "epoch": 12.0,
+      "train_loss": 0.07244149203836552,
+      "train_accuracy": 0.9708360337005832,
+      "val_loss": 0.3595941103068558,
+      "val_accuracy": 0.8756756756756757
+    }
+  ],
+  "classes": [
+    "forged",
+    "real"
+  ],
+  "checkpoint": "D:\\Projects\\VS Projects\\ISIT\\models\\best.pt"
+}
